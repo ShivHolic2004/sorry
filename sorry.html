@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Bugiiiibuuu 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: none; /* PURI SITE ME CAT */
+  }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffdde1, #ee9ca7, #ff9a9e);
+    color: #000000; /* 👈 AB SAB TEXT BLACK */
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+  section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  h1, h2 {
+    font-weight: 700;
+    color: #000; /* Heading bhi black */
+    text-shadow: 0 0 10px #ffffff, 0 0 20px #ffb3c1; /* glow halka white rakha */
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  h1 { font-size: 2.8em; margin-bottom: 15px; }
+  h2 { font-size: 2.2em; margin-bottom: 15px; }
+  p { font-size: 1.25em; max-width: 650px; line-height: 1.8; color: #000000; /* Para black */}
+  
+  @keyframes glow {
+    from { text-shadow: 0 0 10px #ffffff, 0 0 20px #ffb3c1; }
+    to { text-shadow: 0 0 20px #ffffff, 0 0 30px #ff80ab, 0 0 40px #ff80ab; }
+  }
+
+  .heart { font-size: 80px; animation: beat 1.2s infinite; }
+  @keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
+
+  button {
+    background: #000; /* button black */
+    color: #fff; /* text white */
+    border: none;
+    padding: 16px 40px;
+    font-size: 1.1em;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: none;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    margin-top: 25px;
+    transition: .3s;
+  }
+  button:hover { transform: scale(1.08); box-shadow: 0 0 30px #000; }
+
+  .card {
+    background: rgba(255,255,255,0.6); /* card halka white */
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 25px;
+    margin: 15px;
+    max-width: 550px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+
+  /* CAT CURSOR */
+  #cat {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    pointer-events: none;
+    z-index: 9999;
+    font-size: 40px;
+    transition: 0.05s;
+  }
+
+  .balloon {
+    position: fixed;
+    bottom: -100px;
+    width: 50px;
+    height: 70px;
+    border-radius: 50%;
+    animation: float 8s infinite ease-in;
+    z-index: -1;
+  }
+  @keyframes float { to { transform: translateY(-120vh) rotate(30deg); opacity: 0; } }
+
+  #finalLetter { display: none; animation: fadeIn 1s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+
+  /* SONG PLAYER */
+  audio {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    opacity: 0.8;
+  }
+</style>
+</head>
+<body>
+  
+<!-- SONG ADD KIYA -->
+<audio id="bgSong" loop controls>
+  <source src="sample.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
+<div id="cat">🐱</div> <!-- CUTE CAT -->
+
+<!-- Section 1: Intro -->
+<section>
+  <div class="heart">💖</div>
+  <h1>Heyy Bugiiiibuuu 🥺</h1>
+  <p>Thodi si narazgi... bahut saara pyaar<br>Scroll kar na please</p>
+</section>
+
+<!-- Section 2: Galti -->
+<section style="background: rgba(0,0,0,0.05);">
+  <h2>Mujhse galti ho gyi</h2>
+  <div class="card">
+    <p>Muje call ka pata nahi chala sach mein bugu 😔<br>
+    Barish mai bheeg gya tha pura... phone bhi gila ho gaya tha.<br>
+    Sorry lady love maff kr doo 💌</p>
+  </div>
+</section>
+
+<!-- Section 3: Tu special hai -->
+<section>
+  <h2>Tu kitni special hai</h2>
+  <div class="card">
+    <p>Tu please aise block mat kiya kar sach mein teri ksm 🥺<br>
+    Bhut buraa feel hota hai. <br>
+    Teri ek baat na ho to din adhura lagta hai. <br>
+    Tu meri duniya hai Bugiiiibuuu ✨</p>
+  </div>
+</section>
+
+<!-- Section 4: Promise -->
+<section style="background: rgba(0,0,0,0.05);">
+  <h2>Promise krta hu</h2>
+  <div class="card">
+    <p>1. Dhyan rakhunga 💯<br>
+              2. Hurt nahi karunga<br>
+              3. Roz kuch na kuch special try karne ki koshish karunga<br>
+              4. Tujhe sabse zyada pyaar karunga<br><br>
+       Sorry bugiibuuu
+    </p>
+  </div>
+</section>
+
+<!-- Section 5: Final -->
+<section>
+  <h2>Last mein bas itna</h2>
+  <button onclick="document.getElementById('finalLetter').style.display='block'">
+    Ek baar dekh le na 💌
+  </button>
+  <div id="finalLetter" class="card">
+    <h3>Meri Bugiiiibuuu ke liye</h3>
+    <p>Tumhare bina sab suna lagta hai.<br>
+    Please maff kr doo.<br>
+    I love you... aur sorry bhi 💖<br><br>- Tere wala shivholic</p>
+  </div>
+</section>
+
+<script>
+  // CAT CURSOR FOLLOW
+  const cat = document.getElementById('cat');
+  document.addEventListener('mousemove', (e) => {
+    cat.style.left = e.pageX + 10 + 'px';
+    cat.style.top = e.pageY + 10 + 'px';
+  });
+
+  // BALLOONS
+  for(let i = 0; i < 20; i++) {
+    let b = document.createElement('div');
+    b.className = 'balloon';
+    b.style.left = Math.random() * 100 + '%';
+    b.style.background = `hsl(${Math.random() * 360}, 100%, 75%)`;
+    b.style.animationDelay = Math.random() * 6 + 's';
+    document.body.appendChild(b);
+  }
+</script>
+
+</body>
+</html>
